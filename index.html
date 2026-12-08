@@ -3,45 +3,221 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — PerkPlayCoin</title>
+  <title>PerkPlayCoin — Official Privacy Policy &amp; App Info</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0b0d14; color: #e5e7eb; line-height: 1.65; margin: 0; padding: 32px 16px; }
-    .wrap { max-width: 780px; margin: 0 auto; background: #141824; border: 1px solid #2b3145; border-radius: 16px; padding: 28px 24px; }
-    h1 { color: #facc15; margin-top: 0; font-size: 1.75rem; }
-    h2 { color: #d4a843; font-size: 1.15rem; margin-top: 24px; }
-    a { color: #38bdf8; }
-    .meta { color: #9ca3af; font-size: 0.9rem; margin-bottom: 20px; }
+    :root {
+      --bg: #070911;
+      --card: rgba(19, 23, 37, 0.88);
+      --border: rgba(212, 168, 67, 0.28);
+      --gold: #facc15;
+      --gold-deep: #d4a843;
+      --emerald: #10b981;
+      --cyan: #38bdf8;
+      --purple: #a855f7;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 12% 8%, rgba(16, 185, 129, 0.20), transparent 40%),
+        radial-gradient(circle at 88% 15%, rgba(168, 85, 247, 0.22), transparent 42%),
+        radial-gradient(circle at 50% 90%, rgba(250, 204, 21, 0.14), transparent 45%),
+        var(--bg);
+      line-height: 1.7;
+      padding: 28px 16px 56px;
+    }
+    .container { max-width: 880px; margin: 0 auto; }
+    .hero {
+      background: linear-gradient(135deg, rgba(28, 25, 48, 0.95), rgba(14, 24, 34, 0.95));
+      border: 1.5px solid rgba(250, 204, 21, 0.45);
+      border-radius: 24px;
+      padding: 32px 28px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55), 0 0 36px rgba(250, 204, 21, 0.12);
+      margin-bottom: 22px;
+      position: relative;
+      overflow: hidden;
+    }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .badge {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(250, 204, 21, 0.14);
+      border: 1px solid rgba(250, 204, 21, 0.45);
+      color: var(--gold);
+    }
+    .badge.green { background: rgba(16, 185, 129, 0.14); border-color: rgba(16, 185, 129, 0.45); color: #34d399; }
+    .badge.blue { background: rgba(56, 189, 248, 0.14); border-color: rgba(56, 189, 248, 0.45); color: var(--cyan); }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.75rem, 3.6vw, 2.4rem);
+      background: linear-gradient(90deg, #fde68a, #facc15, #34d399, #38bdf8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-weight: 900;
+    }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 16px; }
+    .meta a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+    .games-strip { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .game-pill {
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #f3f4f6;
+    }
+    .grid { display: grid; gap: 16px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+    }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 1.15rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--gold);
+    }
+    .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: #1a1204;
+      background: linear-gradient(135deg, #fde68a, #d4a843);
+    }
+    ul { margin: 8px 0 0; padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    strong { color: #f9fafb; }
+    a { color: var(--cyan); }
+    .highlight-box {
+      margin-top: 12px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: rgba(16, 185, 129, 0.10);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: #d1fae5;
+      font-size: 0.93rem;
+    }
+    .footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 26px;
+    }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <h1>Privacy Policy — PerkPlayCoin</h1>
-    <div class="meta">Developer: PerkPlay Studio &bull; Effective Date: December 8, 2026 &bull; Contact: <a href="mailto:ak8002711104@gmail.com">ak8002711104@gmail.com</a></div>
+  <div class="container">
+    <header class="hero">
+      <div class="badge-row">
+        <span class="badge">PerkPlay Studio</span>
+        <span class="badge green">100% Free Casual Gaming</span>
+        <span class="badge blue">Google Play Compliant</span>
+      </div>
+      <h1>Privacy Policy &mdash; PerkPlayCoin</h1>
+      <div class="meta">
+        Effective Date: <strong>December 8, 2026</strong> &bull;
+        Package: <strong>com.perkplay.app</strong> &bull;
+        Support: <a href="mailto:ak8002711104@gmail.com">ak8002711104@gmail.com</a>
+      </div>
+      <p style="margin:0;">
+        <strong>PerkPlay Studio</strong> built <strong>PerkPlayCoin</strong> as an ad-supported casual gaming hub with virtual in-game currency (<strong>Ghop Ghop Currency</strong>). PerkPlayCoin does <strong>not</strong> offer real-money gambling, cash prizes, or monetary withdrawals.
+      </p>
+      <div class="games-strip">
+        <span class="game-pill">&#9818; Royal Chess 3D</span>
+        <span class="game-pill">&#127919; Carrom Arena</span>
+        <span class="game-pill">&#127183; Royal UNO</span>
+        <span class="game-pill">&#9824;&#65039; PerkPlay 28</span>
+        <span class="game-pill">&#128142; Crystal Miner</span>
+        <span class="game-pill">&#9971; Mini Golf</span>
+        <span class="game-pill">&#128127; Devil Troll</span>
+      </div>
+    </header>
 
-    <p><strong>PerkPlay Studio</strong> built the <strong>PerkPlayCoin</strong> Android app as a free, ad-supported casual gaming hub featuring virtual in-game currency (<strong>Ghop Ghop Currency</strong>). PerkPlayCoin does not offer real-money gambling, cash prizes, or monetary payouts.</p>
+    <main class="grid">
+      <section class="card">
+        <h2><span class="num">1</span> Information We Collect</h2>
+        <ul>
+          <li><strong>Account &amp; Profile Data:</strong> When you create an account, we collect your name and either your email address or mobile number via <strong>Supabase Authentication</strong>, along with your chosen display avatar.</li>
+          <li><strong>Virtual Wallet &amp; Game Progress:</strong> We store your virtual <strong>Ghop Ghop Coin</strong> balance, referral code status, and aggregate gameplay stats (total matches played and wins) to keep your profile synced across sessions.</li>
+          <li><strong>Advertising &amp; Device Identifiers:</strong> Our ad partners may collect your Android Advertising ID, IP address, coarse location, and ad interaction telemetry to serve relevant ads and prevent ad fraud.</li>
+          <li><strong>Local Multiplayer (PerkPlay 28):</strong> Offline tabletop multiplayer uses <strong>Google Nearby Connections</strong> (Bluetooth, Wi-Fi Direct, and OS-required local discovery permissions) strictly to link nearby devices without uploading local connection data to our servers.</li>
+        </ul>
+      </section>
 
-    <h2>1. Information We Collect</h2>
-    <ul>
-      <li><strong>Account Information:</strong> When you sign up, we collect your name and either your email address or mobile number via Supabase Authentication to create and secure your profile.</li>
-      <li><strong>Gameplay &amp; Virtual Wallet Data:</strong> We store your virtual coin balance, avatar selection, and basic game statistics (such as matches played and wins) on Supabase.</li>
-      <li><strong>Advertising Data:</strong> We use <strong>Google AdMob</strong> and <strong>Unity Ads</strong> (via AdMob Mediation) to display banner, interstitial, and optional rewarded video ads. These ad partners may collect device identifiers (such as the Android Advertising ID), IP address, and ad interaction data in accordance with their privacy policies.</li>
-      <li><strong>Nearby Multiplayer (PerkPlay 28):</strong> Local multiplayer uses Google Nearby Connections (Bluetooth / Wi-Fi Direct / Location permission required by Android OS for local discovery only) to connect nearby players without transmitting personal data to external servers.</li>
-    </ul>
+      <section class="card">
+        <h2><span class="num">2</span> How We Use Your Information</h2>
+        <ul>
+          <li>To authenticate your account securely and maintain your virtual coin wallet.</li>
+          <li>To prevent duplicate reward claims, automated abuse, and unauthorized coin manipulation.</li>
+          <li>To display banner, interstitial, and optional rewarded video ads so all games remain free to play.</li>
+          <li>To calculate in-app player rank badges and respond to your support or deletion requests.</li>
+        </ul>
+      </section>
 
-    <h2>2. How We Use Information</h2>
-    <p>We use your data strictly to authenticate your account, sync your virtual Ghop Ghop Coins across sessions, prevent fraud/duplicate rewards, operate multiplayer rooms, and serve ads.</p>
+      <section class="card">
+        <h2><span class="num">3</span> Third-Party Services &amp; Ad Partners</h2>
+        <p>PerkPlayCoin integrates trusted third-party SDKs that process data under their own privacy policies:</p>
+        <ul>
+          <li><strong>Google AdMob &amp; Play Services:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+          <li><strong>Unity Ads (via AdMob Mediation):</strong> <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Privacy Policy</a></li>
+          <li><strong>Supabase (Authentication &amp; Database):</strong> <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase Privacy Policy</a></li>
+        </ul>
+      </section>
 
-    <h2>3. Data Security &amp; Retention</h2>
-    <p>All network traffic is encrypted via HTTPS/TLS. We do not sell your personal information to third parties. We retain account and wallet data only as long as your account remains active.</p>
+      <section class="card">
+        <h2><span class="num">4</span> Virtual Currency Notice</h2>
+        <div class="highlight-box">
+          <strong>Ghop Ghop Coins</strong> are strictly virtual in-game points used to unlock mini-games and play friendly matches inside PerkPlayCoin. They have <strong>no cash value</strong>, cannot be redeemed for real money, and cannot be transferred outside the app.
+        </div>
+      </section>
 
-    <h2>4. Account &amp; Data Deletion</h2>
-    <p>You can request deletion of your PerkPlayCoin account and associated data at any time directly inside the app via <strong>Profile &rarr; Account Settings &rarr; Request Account Deletion</strong>, or by emailing <a href="mailto:ak8002711104@gmail.com">ak8002711104@gmail.com</a> with your registered email/phone number. Deletion requests are processed within 7 business days.</p>
+      <section class="card">
+        <h2><span class="num">5</span> Data Security &amp; Retention</h2>
+        <p>All communication between the app and our servers is encrypted in transit using HTTPS/TLS. We do not sell, rent, or trade your personal data. Account and wallet records are retained only while your account remains active.</p>
+      </section>
 
-    <h2>5. Children's Privacy</h2>
-    <p>PerkPlayCoin is intended for a general audience aged 13 and older and is not directed at children under 13. If you believe a child has provided personal information, please contact us for prompt removal.</p>
+      <section class="card">
+        <h2><span class="num">6</span> Your Rights &amp; Account Deletion</h2>
+        <p>You may access, update, or permanently delete your PerkPlayCoin account and associated data at any time:</p>
+        <ul>
+          <li><strong>In-App Deletion:</strong> Open <strong>Profile &rarr; Account Settings &rarr; Request Account Deletion</strong>.</li>
+          <li><strong>Email Request:</strong> Write to <a href="mailto:ak8002711104@gmail.com">ak8002711104@gmail.com</a> from your registered email/phone details. Verified deletion requests are completed within <strong>7 business days</strong>.</li>
+        </ul>
+      </section>
 
-    <h2>6. Contact Us</h2>
-    <p>If you have questions about this Privacy Policy, email us at <a href="mailto:ak8002711104@gmail.com">ak8002711104@gmail.com</a>.</p>
+      <section class="card">
+        <h2><span class="num">7</span> Children&rsquo;s Privacy</h2>
+        <p>PerkPlayCoin is designed for a general audience aged <strong>13 years and older</strong> and does not knowingly collect personal information from children under 13. If you believe a child has provided personal data, please contact us immediately for removal.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="num">8</span> Updates &amp; Contact Us</h2>
+        <p>We may update this Privacy Policy as we add new games or features. Changes will be posted on this page with an updated effective date. For any privacy questions, contact <strong>PerkPlay Studio</strong> at <a href="mailto:ak8002711104@gmail.com">ak8002711104@gmail.com</a>.</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      &copy; 2026 PerkPlay Studio &bull; PerkPlayCoin &bull; Supaul, Bihar, India
+    </footer>
   </div>
 </body>
 </html>
